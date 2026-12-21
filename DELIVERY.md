@@ -35,8 +35,21 @@ ClawHunt #7887　|　BB2695 第三版　|　bb2695-v3
 
 ## 编辑与还原
 
-按文件清单（完整包内 FILE_SCHEDULE.md）还原后使用 Blender 4.2.23 LTS。三维工程第 47–430 帧对应交付 F1–384。[VSE 剪辑工程](revision3/runs/surge02/05_edit/BB2695_v3_Edit.blend)从 F1 开始引用有墙 RGB48 序列（完整包内 04_render/shot_01/）。保持相对目录完整，无需重新烘焙。B 的原始渲染 PNG 留在制作端，对照、无墙工程及全套 B 缓存随包提供。
+按文件清单（完整包内 FILE_SCHEDULE.md）还原后使用 Blender 4.2.23 LTS。三维工程第 47–430 帧对应交付 F1–384。[VSE 剪辑工程](revision3/runs/surge02/05_edit/BB2695_v3_Edit.blend)从 F1 开始引用有墙 RGB48 序列（完整包内 04_render/shot_01/）。保持相对目录完整，主镜头无需重新烘焙。主镜头 A 随附 430 帧完整缓存和 384 张 RGB48 原图。对照组 B 随附可编辑工程、求解参数、贴图、连续对照视频与逐帧测量。B 的模拟缓存和原始渲染序列留在制作端，直接打开 B 工程可检查场景，播放原始水体运动请看连续对照。
 
 技术核验（完整包内 VERIFICATION.md） · 创作来源与权利说明（完整包内 RIGHTS_AND_BOM.md）
 
 本单工程根目录为 `revision3/runs/surge02`。[工程与授权清单](revision3/runs/surge02/manifest.json)逐项列出交付内容和摘要。[声音说明](revision3/runs/surge02/06_audio/README.md)记录静音设置。[正式小样](revision3/runs/surge02/08_preview/shot_01.mp4)由最终主片降码率生成，[联系表](revision3/runs/surge02/08_preview/V3_A_15.jpg)与[同帧核对](revision3/runs/surge02/08_preview/impact_AB.jpg)放在同一目录。连续对照和过程记录另存于 `preview`。
+
+## 无墙对照的独立重建
+
+审片、还原 A 和 VSE 剪辑均无需此步骤。B 工程保留制作时的相对缓存路径和烘焙标记，交付包不含该缓存。若需自行生成新的 B 模拟，使用支持流体的 Blender 4.2.23 LTS，在解压后的 revision3 目录打开终端。确保 blender 可从 PATH 调用，另留超过 30 GB 可用空间并确认 runs/rebuiltB 尚不存在。依次执行下列命令，每步正常退出后再继续。
+
+~~~text
+blender -b --factory-startup --disable-autoexec -t 12 --python-exit-code 11 -P tools/solve.py -- rebuiltB B --warm 46 --frames 384 --mesh 3 --radius 1.58 --grid-y -0.07
+blender -b --factory-startup --disable-autoexec -t 6 runs/rebuiltB/work/B.blend --python-exit-code 11 -P tools/measure.py --
+blender -b --factory-startup --disable-autoexec -t 6 runs/rebuiltB/work/B.blend --python-exit-code 11 -P tools/aeration.py --
+blender -b --factory-startup --disable-autoexec -t 6 runs/rebuiltB/work/B.blend --python-exit-code 11 -P tools/scene.py --
+~~~
+
+打开 runs/rebuiltB/01_project/B.blend 查看新结果。原始参数见 [B.json](revision3/runs/surge02/work/B.json)。重新求解可能改变粒子轨迹及顶点顺序，请使用同次生成的查找图和工程，勿覆盖 surge02。原片逐帧指标以随附记录为准。

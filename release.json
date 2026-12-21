@@ -9,8 +9,8 @@
   "archives": [
     {
       "name": "BB2695_v3_01.zip",
-      "bytes": 1818446290,
-      "sha256": "62f286ba8318f5e4c51cbecf9b53387764dc187663f74bd0c604fd450ca178cd",
+      "bytes": 1818138407,
+      "sha256": "d5b88a055bcd07a2c104522cee7a2fa7bf670b7ade59e9ddd9c0a0b400a16604",
       "files": 1739
     },
     {
@@ -75,70 +75,16 @@
     },
     {
       "name": "BB2695_v3_12.zip",
-      "bytes": 1814002199,
-      "sha256": "6882c12eabf2c4ebd15b3913f07ff98b4050efbd582d60bfc20b673060079702",
-      "files": 235
-    },
-    {
-      "name": "BB2695_v3_13.zip",
-      "bytes": 1817147997,
-      "sha256": "b9d648b4b5372a03e64cdb4029faa3b93ad1485c6ac33d3013f5cfc47b1b9bbf",
-      "files": 289
-    },
-    {
-      "name": "BB2695_v3_14.zip",
-      "bytes": 1817515167,
-      "sha256": "a9bc09700b72b8a4a9000f311888d02e0d403cdddddebcb334a388411df91652",
-      "files": 234
-    },
-    {
-      "name": "BB2695_v3_15.zip",
-      "bytes": 1818327474,
-      "sha256": "422c79bdbfcccbd6a0f9dedd521bca33a5e504ba8ba33033d4c5e518f4af8381",
-      "files": 202
-    },
-    {
-      "name": "BB2695_v3_16.zip",
-      "bytes": 1817064160,
-      "sha256": "adf7b8897ba229fa71b0dda35effd70fef89294c8f243eb785fd16d861a9d895",
-      "files": 179
-    },
-    {
-      "name": "BB2695_v3_17.zip",
-      "bytes": 1805679532,
-      "sha256": "0a3196ae2badadb231742aa5b271ba6ad11ec16903fc437c6811ac3f748b236b",
-      "files": 159
-    },
-    {
-      "name": "BB2695_v3_18.zip",
-      "bytes": 1816774575,
-      "sha256": "028741595b53bd4848383aecf0696723ebd6363a517f53385212fe0efe1810f1",
-      "files": 146
-    },
-    {
-      "name": "BB2695_v3_19.zip",
-      "bytes": 1816284865,
-      "sha256": "b3a0c45ef75c91732a716ca0717d9884859268670688d0ca027d0c248af0c491",
-      "files": 135
-    },
-    {
-      "name": "BB2695_v3_20.zip",
-      "bytes": 1812237910,
-      "sha256": "281e79dd48b2bea8f6ea7df56d8085fb37f506032dfa1c8eec2ee86f1d2c1068",
-      "files": 129
-    },
-    {
-      "name": "BB2695_v3_21.zip",
-      "bytes": 1353593958,
-      "sha256": "0986f28d6ed88b3e9b14be9de14bd5ef013c7da7f29d279056134c9ec1e2b2f0",
-      "files": 93
+      "bytes": 1033129763,
+      "sha256": "62655e0883952901b1124b59ae68cd92affceff0cb1370170d003c5ea80ee02e",
+      "files": 81
     }
   ],
   "support": [
     {
       "name": "manifest.json",
-      "bytes": 755182,
-      "sha256": "f6ee8eac3548a56bf4b66a194cbae1a215e112fc1a80e04dd2299807aa2c8cb9"
+      "bytes": 509250,
+      "sha256": "c8d0f6cb011ba4c13e3e1f94f24292bc63714f06f4574431116d85bc3896ac0e"
     },
     {
       "name": "restore.py",
@@ -146,7 +92,7 @@
       "sha256": "af6e075303f20e766d6166a901c49251fa5e5b1a155ddd9b475e784bf40b0cc1"
     }
   ],
-  "file_count": 5451,
-  "extracted_bytes": 37617781957,
-  "archive_bytes": 37618815341
+  "file_count": 3731,
+  "extracted_bytes": 20962316758,
+  "archive_bytes": 20963009384
 }

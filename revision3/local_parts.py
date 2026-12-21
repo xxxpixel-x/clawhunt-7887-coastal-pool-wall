@@ -36,7 +36,7 @@ def files():
         for kind in ('foam','lift'):
             for i in range(1,385):yield R/f'02_assets/{c}/{kind}_{i:04}.png'
     for i in range(1,385):yield R/f'04_render/shot_01/poolwall_{i:04}.png'
-    for c in 'AB':
+    for c in 'A':
         for i in range(1,431):
             for sub,stem,ext in [('config','config','uni'),('data','fluid_data','vdb'),
                                  ('mesh','fluid_mesh','bobj.gz'),('particles','fluid_particles','vdb')]:
@@ -57,7 +57,7 @@ def plan():
     for x in (selected,pair['left_A'],pair['right_B']):
         require(len(x['mae_all'])==len(x['vmaf_all'])==384 and max(x['mae_all'])<=5,'frame metrics')
     items=list(files())
-    require(len(items)==len(set(items)) and len(items)>5400,'inventory')
+    require(len(items)==len(set(items)) and len(items)==3731,'inventory')
     chunks=[[]]
     total=size=0
     for p in items:

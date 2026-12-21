@@ -10,7 +10,7 @@
 | --- | --- |
 | 外墙、池腔、栏杆、岸体与旗帜 | 本单程序建模，[resort.py](revision3/tools/resort.py)、[shore.py](revision3/tools/shore.py)、[solve.py](revision3/tools/solve.py) |
 | 天空、日光、运镜与材质 | Blender 原生节点及骨骼，[scene.py](revision3/tools/scene.py)、[surface.py](revision3/tools/surface.py)，成品在 [01_project](revision3/runs/surge02/01_project) |
-| FLIP 水面、飞沫、泡沫 | 两次独立求解，[求解工程与参数](revision3/runs/surge02/work)、有墙缓存（完整包内 03_cache/A/）、无墙缓存（完整包内 03_cache/B/） |
+| FLIP 水面、飞沫、泡沫 | 两次独立求解，[求解工程与参数](revision3/runs/surge02/work)、有墙缓存（完整包内 03_cache/A/）、[无墙参数](revision3/runs/surge02/work/B.json)与[无墙测量](revision3/runs/surge02/03_cache/analysis/B.json)，B 缓存仅留制作端 |
 | 泡沫与冲高查找图、接触修正 | 本次缓存派生，[measure.py](revision3/tools/measure.py)、[aeration.py](revision3/tools/aeration.py)、[film.py](revision3/tools/film.py)、02_assets（完整包内 02_assets/）、[测量数据](revision3/runs/surge02/03_cache/analysis) |
 | 画面与剪辑 | 本单 Cycles 原始序列（完整包内 04_render/shot_01/）、[VSE](revision3/runs/surge02/05_edit/BB2695_v3_Edit.blend)、主片（完整包内 07_output/BB2695_v3_16s_24fps.mp4）和[预览](revision3/runs/surge02/preview) |
 | 第三方创意素材 | **0 项**。无外采模型、贴图、照片、海浪视频、HDRI、音乐、音效或字体文件随包分发 |
