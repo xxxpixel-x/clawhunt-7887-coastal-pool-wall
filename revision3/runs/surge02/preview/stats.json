@@ -1,0 +1,122 @@
+{
+  "meshes": 384,
+  "pre_roll": 46,
+  "camera_matched": true,
+  "core_max": 0,
+  "stations_082": [
+    39,
+    62,
+    82,
+    77
+  ],
+  "cap_95": 96,
+  "first_cross_10": 107,
+  "first_pool_10": 113,
+  "main": {
+    "z_max": {
+      "frame": 178,
+      "A": 7.454159736633301,
+      "B_same": 1.9710687398910522,
+      "B_peak": 1.9710687398910522,
+      "B_frame": 178,
+      "window": [
+        88,
+        178
+      ]
+    },
+    "z95": {
+      "frame": 131,
+      "A": 4.566666603088379,
+      "B_same": 1.6333332061767578,
+      "B_peak": 1.65643138885498,
+      "B_frame": 135,
+      "window": [
+        88,
+        178
+      ]
+    },
+    "mid_z": {
+      "frame": 178,
+      "A": 7.423933982849121,
+      "B_same": 0.9576427936553955,
+      "B_peak": 1.8782165050506592,
+      "B_frame": 129,
+      "window": [
+        88,
+        178
+      ]
+    }
+  },
+  "spray": {
+    "frame": 198,
+    "A": 5774,
+    "B_same": 0,
+    "B_peak": 0,
+    "B_frame": 88,
+    "window": [
+      88,
+      198
+    ]
+  },
+  "whole_shot": {
+    "z_max": {
+      "frame": 182,
+      "A": 7.46199369430542,
+      "B_same": 1.9799529314041138,
+      "B_peak": 2.0333333015441895,
+      "B_frame": 212,
+      "window": [
+        1,
+        384
+      ]
+    },
+    "max_z": {
+      "frame": 188,
+      "A": 7.569652557373047,
+      "B_same": 3.3826661109924316,
+      "B_peak": 5.233262062072754,
+      "B_frame": 364,
+      "window": [
+        1,
+        384
+      ]
+    },
+    "spray_clear": {
+      "frame": 220,
+      "A": 6473,
+      "B_same": 0,
+      "B_peak": 0,
+      "B_frame": 1,
+      "window": [
+        1,
+        384
+      ]
+    }
+  },
+  "intrusions": {
+    "cap": {
+      "maximum": 0,
+      "frames": []
+    },
+    "rail": {
+      "maximum": 0,
+      "frames": []
+    },
+    "all_rails": {
+      "maximum": 0,
+      "frames": []
+    },
+    "sideL": {
+      "maximum": 0,
+      "frames": []
+    },
+    "sideR": {
+      "maximum": 0,
+      "frames": []
+    },
+    "core": {
+      "maximum": 0,
+      "frames": []
+    }
+  }
+}

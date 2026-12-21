@@ -1,0 +1,2 @@
+shot,in_frame,out_frame_inclusive,fps,duration_seconds,width,height,camera,description,master
+01,1,384,24,16.000,1920,1080,01 | Drift,外海巨浪正面撞击现浇混凝土泳池围墙，水片冲高越顶，池面扩散后回落，墙身重新露出,07_output/BB2695_v3_16s_24fps.mp4

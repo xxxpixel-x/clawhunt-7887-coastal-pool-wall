@@ -1,0 +1,152 @@
+{
+  "repository": "xxxpixel-x/clawhunt-7887-coastal-pool-wall",
+  "tag": "bb2695-v3",
+  "master": {
+    "name": "BB2695_v3_16s_24fps.mp4",
+    "bytes": 94256155,
+    "sha256": "39103bd38cac1cded2ad3ff4458879aec765f534a379f2d7846540eb009d3b01"
+  },
+  "archives": [
+    {
+      "name": "BB2695_v3_01.zip",
+      "bytes": 1818446290,
+      "sha256": "62f286ba8318f5e4c51cbecf9b53387764dc187663f74bd0c604fd450ca178cd",
+      "files": 1739
+    },
+    {
+      "name": "BB2695_v3_02.zip",
+      "bytes": 1818188370,
+      "sha256": "9c4be422f4908c616fd47ec73dd418b5435845a8b48aad82512c8086d1bdaeee",
+      "files": 162
+    },
+    {
+      "name": "BB2695_v3_03.zip",
+      "bytes": 1816623275,
+      "sha256": "8fe8b9ac9ee61b26cd0c978ff6ab22cf9f5930eee6b803dc29195fa5f75fdd6f",
+      "files": 228
+    },
+    {
+      "name": "BB2695_v3_04.zip",
+      "bytes": 1819209122,
+      "sha256": "5bc9563f48367d68667019af885d07f60902bb4eaaa47107818a04210efb7bcf",
+      "files": 288
+    },
+    {
+      "name": "BB2695_v3_05.zip",
+      "bytes": 1818664387,
+      "sha256": "bd23d175293740d885695961c5e3286109bdbd4cc160d81a94a28bd270d5e436",
+      "files": 233
+    },
+    {
+      "name": "BB2695_v3_06.zip",
+      "bytes": 1813555378,
+      "sha256": "809f88b3bdd8df479b815e6e1c2a302d09fa3e75bb90ea42e6d149380111e254",
+      "files": 203
+    },
+    {
+      "name": "BB2695_v3_07.zip",
+      "bytes": 1805590762,
+      "sha256": "cab02a28ed341528316610a727653371793001fbf2c0d51b4148151d49d1b04e",
+      "files": 183
+    },
+    {
+      "name": "BB2695_v3_08.zip",
+      "bytes": 1811807547,
+      "sha256": "01bbaaff8525d260123c43e3860d5065ecee72bcb6362b011eb9a5387be976af",
+      "files": 166
+    },
+    {
+      "name": "BB2695_v3_09.zip",
+      "bytes": 1805382403,
+      "sha256": "3fb4cdba7496b54bd595bc06b4a0e9ce11731b04a2c9177fa9a2c26c7812c96a",
+      "files": 156
+    },
+    {
+      "name": "BB2695_v3_10.zip",
+      "bytes": 1806646795,
+      "sha256": "f0324e32886a9d234701a6dd2aed09c36c8a015ddd77cb8604488aecf37f2be0",
+      "files": 148
+    },
+    {
+      "name": "BB2695_v3_11.zip",
+      "bytes": 1796073175,
+      "sha256": "ebee4fc7ad05fe02ed84076fa01722e92fbfbc068cbdcab4cadcb85cfbcc46f7",
+      "files": 144
+    },
+    {
+      "name": "BB2695_v3_12.zip",
+      "bytes": 1814002199,
+      "sha256": "6882c12eabf2c4ebd15b3913f07ff98b4050efbd582d60bfc20b673060079702",
+      "files": 235
+    },
+    {
+      "name": "BB2695_v3_13.zip",
+      "bytes": 1817147997,
+      "sha256": "b9d648b4b5372a03e64cdb4029faa3b93ad1485c6ac33d3013f5cfc47b1b9bbf",
+      "files": 289
+    },
+    {
+      "name": "BB2695_v3_14.zip",
+      "bytes": 1817515167,
+      "sha256": "a9bc09700b72b8a4a9000f311888d02e0d403cdddddebcb334a388411df91652",
+      "files": 234
+    },
+    {
+      "name": "BB2695_v3_15.zip",
+      "bytes": 1818327474,
+      "sha256": "422c79bdbfcccbd6a0f9dedd521bca33a5e504ba8ba33033d4c5e518f4af8381",
+      "files": 202
+    },
+    {
+      "name": "BB2695_v3_16.zip",
+      "bytes": 1817064160,
+      "sha256": "adf7b8897ba229fa71b0dda35effd70fef89294c8f243eb785fd16d861a9d895",
+      "files": 179
+    },
+    {
+      "name": "BB2695_v3_17.zip",
+      "bytes": 1805679532,
+      "sha256": "0a3196ae2badadb231742aa5b271ba6ad11ec16903fc437c6811ac3f748b236b",
+      "files": 159
+    },
+    {
+      "name": "BB2695_v3_18.zip",
+      "bytes": 1816774575,
+      "sha256": "028741595b53bd4848383aecf0696723ebd6363a517f53385212fe0efe1810f1",
+      "files": 146
+    },
+    {
+      "name": "BB2695_v3_19.zip",
+      "bytes": 1816284865,
+      "sha256": "b3a0c45ef75c91732a716ca0717d9884859268670688d0ca027d0c248af0c491",
+      "files": 135
+    },
+    {
+      "name": "BB2695_v3_20.zip",
+      "bytes": 1812237910,
+      "sha256": "281e79dd48b2bea8f6ea7df56d8085fb37f506032dfa1c8eec2ee86f1d2c1068",
+      "files": 129
+    },
+    {
+      "name": "BB2695_v3_21.zip",
+      "bytes": 1353593958,
+      "sha256": "0986f28d6ed88b3e9b14be9de14bd5ef013c7da7f29d279056134c9ec1e2b2f0",
+      "files": 93
+    }
+  ],
+  "support": [
+    {
+      "name": "manifest.json",
+      "bytes": 755182,
+      "sha256": "f6ee8eac3548a56bf4b66a194cbae1a215e112fc1a80e04dd2299807aa2c8cb9"
+    },
+    {
+      "name": "restore.py",
+      "bytes": 4748,
+      "sha256": "af6e075303f20e766d6166a901c49251fa5e5b1a155ddd9b475e784bf40b0cc1"
+    }
+  ],
+  "file_count": 5451,
+  "extracted_bytes": 37617781957,
+  "archive_bytes": 37618815341
+}

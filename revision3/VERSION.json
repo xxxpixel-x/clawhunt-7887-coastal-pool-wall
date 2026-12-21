@@ -1,0 +1,14 @@
+{
+  "project": "BB2695_CoastalPoolWall_WaveHit",
+  "revision": "bb2695-v3",
+  "run": "surge02",
+  "stage": "local-production",
+  "blender": "4.2.23",
+  "frames": 384,
+  "fps": 24,
+  "size": [1920,1080],
+  "warm": 46,
+  "samples": 64,
+  "noise_threshold": 0.04,
+  "audio": false
+}
